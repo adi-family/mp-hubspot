@@ -1,0 +1,6 @@
+name = "HubSpot"
+description = "HubSpot's official remote MCP server — query CRM contacts, companies, deals, tickets, and engagement history."
+
+[transport]
+kind = "http"
+url = "https://mcp.hubspot.com"
